@@ -1,0 +1,6 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:udid": "RFCXB0LFP9Z",
+  "appium:noReset": true
+}

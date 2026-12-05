@@ -1,0 +1,122 @@
+INFO     LoginPage:login_page.py:21 Test started: 95 steps
+INFO     LoginPage:login_page.py:22 [1/95] open https://www.saucedemo.com/
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203414_01_www_saucedemo.png
+INFO     LoginPage:login_page.py:30 Page now: https://www.saucedemo.com/ | Swag Labs
+INFO     LoginPage:login_page.py:31 [2/95] click user-name
+INFO     LoginPage:login_page.py:41 [3/95] type into user-name
+INFO     LoginPage:login_page.py:51 [4/95] click password
+INFO     LoginPage:login_page.py:61 [5/95] type into password
+INFO     LoginPage:login_page.py:71 [6/95] click login-button
+INFO     LoginPage:login_page.py:80 [7/95] check text of react-burger-menu-btn
+INFO     LoginPage:login_page.py:92 [8/95] check text of span.title
+INFO     LoginPage:login_page.py:101 [9/95] check text of span.active_option
+INFO     LoginPage:login_page.py:110 [10/95] check text of #item_4_title_link > div.inventory_item_name
+INFO     LoginPage:login_page.py:118 [11/95] check text of add-to-cart-sauce-labs-backpack
+INFO     LoginPage:login_page.py:130 [12/95] check text of #item_0_title_link > div.inventory_item_name
+INFO     LoginPage:login_page.py:138 [13/95] check text of #item_1_title_link > div.inventory_item_name
+INFO     LoginPage:login_page.py:146 [14/95] check text of #item_5_title_link > div.inventory_item_name
+INFO     LoginPage:login_page.py:154 [15/95] check text of #item_2_title_link > div.inventory_item_name
+INFO     LoginPage:login_page.py:162 [16/95] check text of #item_3_title_link > div.inventory_item_name
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203417_02_swag_labs.png
+INFO     InventoryPage:inventory_page.py:29 Page now: https://www.saucedemo.com/inventory.html | Swag Labs
+INFO     InventoryPage:inventory_page.py:30 [17/95] check address /inventory.html
+INFO     InventoryPage:inventory_page.py:36 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203418_03_inventory_page.png
+INFO     InventoryPage:inventory_page.py:42 [18/95] click add-to-cart-sauce-labs-backpack
+INFO     InventoryPage:inventory_page.py:52 [19/95] check text of remove-sauce-labs-backpack
+INFO     InventoryPage:inventory_page.py:61 [20/95] click add-to-cart-sauce-labs-bolt-t-shirt
+INFO     InventoryPage:inventory_page.py:71 [21/95] click add-to-cart-sauce-labs-onesie
+INFO     InventoryPage:inventory_page.py:81 [22/95] click add-to-cart-sauce-labs-bike-light
+INFO     InventoryPage:inventory_page.py:91 [23/95] click add-to-cart-sauce-labs-fleece-jacket
+INFO     InventoryPage:inventory_page.py:101 [24/95] click add-to-cart-test.allthethings()-t-shirt-(red)
+INFO     InventoryPage:inventory_page.py:110 [25/95] click remove-sauce-labs-onesie
+INFO     InventoryPage:inventory_page.py:120 [26/95] check text of add-to-cart-sauce-labs-onesie
+INFO     InventoryPage:inventory_page.py:129 [27/95] click a.shopping_cart_link
+INFO     InventoryPage:inventory_page.py:138 [28/95] check text of span.title
+INFO     InventoryPage:inventory_page.py:147 [29/95] check text of div.cart_quantity_label
+INFO     InventoryPage:inventory_page.py:156 [30/95] check text of div.cart_desc_label
+INFO     InventoryPage:inventory_page.py:165 [31/95] check text of continue-shopping
+INFO     InventoryPage:inventory_page.py:174 [32/95] check text of checkout
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203420_04_swag_labs.png
+INFO     CartPage:cart_page.py:20 Page now: https://www.saucedemo.com/cart.html | Swag Labs
+INFO     CartPage:cart_page.py:21 [33/95] check address /cart.html
+INFO     CartPage:cart_page.py:27 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203422_05_cart_page.png
+INFO     CartPage:cart_page.py:33 [34/95] click remove-sauce-labs-bike-light
+INFO     CartPage:cart_page.py:43 [35/95] click checkout
+INFO     CartPage:cart_page.py:52 [36/95] check text of span.title
+INFO     CartPage:cart_page.py:61 [37/95] check text of cancel
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203423_06_swag_labs.png
+INFO     CheckoutPage:checkout_page.py:22 Page now: https://www.saucedemo.com/checkout-step-one.html | Swag Labs
+INFO     CheckoutPage:checkout_page.py:23 [38/95] check address /checkout-step-one.html
+INFO     CheckoutPage:checkout_page.py:29 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203423_07_checkout_page.png
+INFO     CheckoutPage:checkout_page.py:35 [39/95] mouse over root
+INFO     CheckoutPage:checkout_page.py:39 [40/95] click first-name
+INFO     CheckoutPage:checkout_page.py:49 [41/95] type into first-name
+INFO     CheckoutPage:checkout_page.py:58 [42/95] type into last-name
+INFO     CheckoutPage:checkout_page.py:67 [43/95] context click postal-code
+INFO     CheckoutPage:checkout_page.py:71 [44/95] click postal-code
+INFO     CheckoutPage:checkout_page.py:80 [45/95] type into postal-code
+INFO     CheckoutPage:checkout_page.py:89 [46/95] click continue
+INFO     CheckoutPage:checkout_page.py:98 [47/95] check text of span.title
+INFO     CheckoutPage:checkout_page.py:107 [48/95] check text of div.cart_quantity_label
+INFO     CheckoutPage:checkout_page.py:116 [49/95] check text of div.cart_desc_label
+INFO     CheckoutPage:checkout_page.py:125 [50/95] check text of #item_4_title_link > div.inventory_item_name
+INFO     CheckoutPage:checkout_page.py:133 [51/95] check text of #item_1_title_link > div.inventory_item_name
+INFO     CheckoutPage:checkout_page.py:141 [52/95] check text of #item_5_title_link > div.inventory_item_name
+INFO     CheckoutPage:checkout_page.py:149 [53/95] check text of #item_3_title_link > div.inventory_item_name
+INFO     CheckoutPage:checkout_page.py:157 [54/95] check text of div[data-test='payment-info-label']
+INFO     CheckoutPage:checkout_page.py:165 [55/95] check text of div[data-test='payment-info-value']
+INFO     CheckoutPage:checkout_page.py:173 [56/95] check text of div[data-test='shipping-info-label']
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203426_08_swag_labs.png
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:21 Page now: https://www.saucedemo.com/checkout-step-two.html | Swag Labs
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:22 [57/95] check address /checkout-step-two.html
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:28 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203427_09_saucedemo_checkout_page.png
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:34 [58/95] click finish
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:43 [59/95] check text of h2.complete-header
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:52 [60/95] check text of span.title
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:61 [61/95] check text of div.complete-text
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:70 [62/95] check text of back-to-products
+INFO     SaucedemoCheckoutPage:saucedemo_checkout_page.py:82 [63/95] check text of generate-pdf-order
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203429_10_swag_labs.png
+INFO     CheckoutPage2:checkout_page2.py:24 Page now: https://www.saucedemo.com/checkout-complete.html | Swag Labs
+INFO     CheckoutPage2:checkout_page2.py:25 [64/95] check address /checkout-complete.html
+INFO     CheckoutPage2:checkout_page2.py:31 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203429_11_checkout_page2.png
+INFO     CheckoutPage2:checkout_page2.py:37 [65/95] mouse over root
+INFO     CheckoutPage2:checkout_page2.py:41 [66/95] click generate-pdf-order
+INFO     CheckoutPage2:checkout_page2.py:51 [67/95] click back-to-products
+INFO     CheckoutPage2:checkout_page2.py:61 [68/95] check text of span.title
+INFO     CheckoutPage2:checkout_page2.py:70 [69/95] check text of span.active_option
+INFO     CheckoutPage2:checkout_page2.py:79 [70/95] check text of #item_4_title_link > div.inventory_item_name
+INFO     CheckoutPage2:checkout_page2.py:87 [71/95] check text of add-to-cart-sauce-labs-backpack
+INFO     CheckoutPage2:checkout_page2.py:99 [72/95] check text of #item_0_title_link > div.inventory_item_name
+INFO     CheckoutPage2:checkout_page2.py:107 [73/95] check text of #item_1_title_link > div.inventory_item_name
+INFO     CheckoutPage2:checkout_page2.py:115 [74/95] check text of #item_5_title_link > div.inventory_item_name
+INFO     CheckoutPage2:checkout_page2.py:123 [75/95] check text of #item_2_title_link > div.inventory_item_name
+INFO     CheckoutPage2:checkout_page2.py:131 [76/95] check text of #item_3_title_link > div.inventory_item_name
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203431_12_swag_labs.png
+INFO     InventoryPage:inventory_page.py:186 Page now: https://www.saucedemo.com/inventory.html | Swag Labs
+INFO     InventoryPage:inventory_page.py:187 [77/95] check address /inventory.html
+INFO     InventoryPage:inventory_page.py:193 Opened Swag Labs
+INFO     screenshot:base_page.py:72 Screenshot saved: 20261201_203433_13_inventory_page.png
+INFO     InventoryPage:inventory_page.py:199 [78/95] click react-burger-menu-btn
+INFO     InventoryPage:inventory_page.py:209 [79/95] check text of inventory_sidebar_link
+INFO     InventoryPage:inventory_page.py:218 [80/95] check text of dynamic_catalog_sidebar_link
+INFO     InventoryPage:inventory_page.py:227 [81/95] check text of about_sidebar_link
+INFO     InventoryPage:inventory_page.py:236 [82/95] check text of logout_sidebar_link
+INFO     InventoryPage:inventory_page.py:245 [83/95] check text of reset_sidebar_link
+INFO     InventoryPage:inventory_page.py:254 [84/95] check text of react-burger-cross-btn
+INFO     InventoryPage:inventory_page.py:266 [85/95] click logout_sidebar_link
+INFO     InventoryPage:inventory_page.py:275 [86/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:287 [87/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:299 [88/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:311 [89/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:323 [90/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:335 [91/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:347 [92/95] check text of login_credentials
+INFO     InventoryPage:inventory_page.py:359 [93/95] check text of #login_credentials > h4
+INFO     InventoryPage:inventory_page.py:367 [94/95] check text of div.login_password
+INFO     InventoryPage:inventory_page.py:376 [95/95] check text of div.login_password

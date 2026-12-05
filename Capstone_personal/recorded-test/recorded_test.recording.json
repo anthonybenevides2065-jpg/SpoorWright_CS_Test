@@ -1,0 +1,3330 @@
+{
+  "version": 1,
+  "name": "recorded test",
+  "baseUrl": "",
+  "recordedAt": "2026-12-02T01:30:25.306Z",
+  "steps": [
+    {
+      "id": 1,
+      "action": "navigate",
+      "value": "https://www.saucedemo.com/",
+      "observedDelayMs": 0
+    },
+    {
+      "id": 2,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "user-name",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "user-name",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#user-name",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"user-name\" name=\"user-name\" class=\"input_error form_input\" type=\"text\">",
+        "pageUrl": "https://www.saucedemo.com/",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 3,
+      "action": "type",
+      "target": {
+        "strategy": "ID",
+        "value": "user-name",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "user-name",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#user-name",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"user-name\" name=\"user-name\" class=\"input_error form_input\" type=\"text\">"
+      },
+      "value": "standard_user"
+    },
+    {
+      "id": 4,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "password",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "password",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#password",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"password\" name=\"password\" class=\"input_error form_input\" type=\"password\">",
+        "pageUrl": "https://www.saucedemo.com/",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 5,
+      "action": "type",
+      "target": {
+        "strategy": "ID",
+        "value": "password",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "password",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#password",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"password\" name=\"password\" class=\"input_error form_input\" type=\"password\">"
+      },
+      "secret": true,
+      "env": "TEST_PASSWORD"
+    },
+    {
+      "id": 17,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "login-button",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "submit-button",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "login-button",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"login-button\" name=\"login-button\" class=\"submit-button btn_action\" type=\"submit\">",
+        "pageUrl": "https://www.saucedemo.com/",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 18,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "react-burger-menu-btn",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#react-burger-menu-btn",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='react-burger-menu-btn']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"react-burger-menu-btn\" type=\"button\">"
+      },
+      "value": "Open Menu"
+    },
+    {
+      "id": 19,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[2]",
+            "index": null,
+            "label": "tag only, item 2 of 4",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Products"
+    },
+    {
+      "id": 20,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.active_option",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[4]",
+            "index": null,
+            "label": "tag only, item 4 of 4",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "active_option",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"active_option\">"
+      },
+      "value": "Name (A to Z)"
+    },
+    {
+      "id": 21,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_4_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[1]",
+            "index": null,
+            "label": "class attribute (exact), item 1 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Backpack"
+    },
+    {
+      "id": 22,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-backpack",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-backpack\" name=\"add-to-cart-sauce-labs-backpack\" class=\"btn btn_primary btn_small btn_inventory \">"
+      },
+      "value": "Add to cart"
+    },
+    {
+      "id": 23,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_0_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[2]",
+            "index": null,
+            "label": "class attribute (exact), item 2 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Bike Light"
+    },
+    {
+      "id": 24,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_1_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[3]",
+            "index": null,
+            "label": "class attribute (exact), item 3 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Bolt T-Shirt"
+    },
+    {
+      "id": 25,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_5_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[4]",
+            "index": null,
+            "label": "class attribute (exact), item 4 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Fleece Jacket"
+    },
+    {
+      "id": 26,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_2_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[5]",
+            "index": null,
+            "label": "class attribute (exact), item 5 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Onesie"
+    },
+    {
+      "id": 27,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_3_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[6]",
+            "index": null,
+            "label": "class attribute (exact), item 6 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Test.allTheThings() T-Shirt (Red)"
+    },
+    {
+      "id": 28,
+      "action": "assertUrl",
+      "value": "/inventory.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 30,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 29,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 31,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-backpack",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 42,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-backpack\" name=\"add-to-cart-sauce-labs-backpack\" class=\"btn btn_primary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 32,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "remove-sauce-labs-backpack",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_secondary",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "remove-sauce-labs-backpack",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 34,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"remove-sauce-labs-backpack\" name=\"remove-sauce-labs-backpack\" class=\"btn btn_secondary btn_small btn_inventory \">"
+      },
+      "value": "Remove"
+    },
+    {
+      "id": 33,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-bolt-t-shirt",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-bolt-t-shirt",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-bolt-t-shirt",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-bolt-t-shirt\" name=\"add-to-cart-sauce-labs-bolt-t-shirt\" class=\"btn btn_primary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 34,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-onesie",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-onesie",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-onesie",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-onesie\" name=\"add-to-cart-sauce-labs-onesie\" class=\"btn btn_primary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 35,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-bike-light",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-bike-light",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-bike-light",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-bike-light\" name=\"add-to-cart-sauce-labs-bike-light\" class=\"btn btn_primary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 36,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-fleece-jacket",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-fleece-jacket",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-fleece-jacket",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-fleece-jacket\" name=\"add-to-cart-sauce-labs-fleece-jacket\" class=\"btn btn_primary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 37,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-test.allthethings()-t-shirt-(red)",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-test\\.allthethings\\(\\)-t-shirt-\\(red\\)",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_primary",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-test.allthethings()-t-shirt-(red)\" name=\"add-to-cart-test.allthethings()-t-shirt-(red)\" class=\"btn btn_primary btn_small btn_inventor...",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 38,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "remove-sauce-labs-onesie",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "remove-sauce-labs-onesie",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#remove-sauce-labs-onesie",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"remove-sauce-labs-onesie\" name=\"remove-sauce-labs-onesie\" class=\"btn btn_secondary btn_small btn_inventory \">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 39,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-onesie",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_primary",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-onesie",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 45,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-onesie\" name=\"add-to-cart-sauce-labs-onesie\" class=\"btn btn_primary btn_small btn_inventory \">"
+      },
+      "value": "Add to cart"
+    },
+    {
+      "id": 40,
+      "action": "click",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "a.shopping_cart_link",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//a[@class='shopping_cart_link']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "LINK_TEXT",
+            "value": "5",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "a",
+        "describe": "<a class=\"shopping_cart_link\">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 41,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[3]",
+            "index": null,
+            "label": "tag only, item 3 of 3",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Your Cart"
+    },
+    {
+      "id": 42,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.cart_quantity_label",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='cart_quantity_label']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "cart_quantity_label",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"cart_quantity_label\">"
+      },
+      "value": "QTY"
+    },
+    {
+      "id": 43,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.cart_desc_label",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='cart_desc_label']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "cart_desc_label",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"cart_desc_label\">"
+      },
+      "value": "Description"
+    },
+    {
+      "id": 44,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "continue-shopping",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "back",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "continue-shopping",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"continue-shopping\" name=\"continue-shopping\" class=\"btn btn_secondary back btn_medium\">"
+      },
+      "value": "Continue Shopping"
+    },
+    {
+      "id": 45,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "checkout",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_action",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "checkout",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"checkout\" name=\"checkout\" class=\"btn btn_action btn_medium checkout_button \">"
+      },
+      "value": "Checkout"
+    },
+    {
+      "id": 46,
+      "action": "assertUrl",
+      "value": "/cart.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/cart.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 48,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/cart.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 47,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/cart.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 49,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "remove-sauce-labs-bike-light",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "remove-sauce-labs-bike-light",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#remove-sauce-labs-bike-light",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 53,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"remove-sauce-labs-bike-light\" name=\"remove-sauce-labs-bike-light\" class=\"btn btn_secondary btn_small cart_button\">",
+        "pageUrl": "https://www.saucedemo.com/cart.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 50,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "checkout",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_action",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "checkout",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"checkout\" name=\"checkout\" class=\"btn btn_action btn_medium checkout_button \">",
+        "pageUrl": "https://www.saucedemo.com/cart.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 51,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[3]",
+            "index": null,
+            "label": "tag only, item 3 of 3",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 70,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Checkout: Your Information"
+    },
+    {
+      "id": 52,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "cancel",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_secondary",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "cancel",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 70,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"cancel\" name=\"cancel\" class=\"btn btn_secondary back btn_medium cart_cancel_link\">"
+      },
+      "value": "Cancel"
+    },
+    {
+      "id": 53,
+      "action": "assertUrl",
+      "value": "/checkout-step-one.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 55,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 54,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 56,
+      "action": "ide",
+      "cmd": "mouseOver",
+      "target": {
+        "strategy": "ID",
+        "value": "root",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#root",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='root']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "arg": "",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"root\">",
+        "rec": true
+      }
+    },
+    {
+      "id": 57,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "first-name",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "firstName",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#first-name",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 200,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"first-name\" name=\"firstName\" class=\"input_error form_input\" type=\"text\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 58,
+      "action": "type",
+      "target": {
+        "strategy": "ID",
+        "value": "first-name",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "firstName",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#first-name",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"first-name\" name=\"firstName\" class=\"input_error form_input\" type=\"text\">"
+      },
+      "value": "Jack"
+    },
+    {
+      "id": 62,
+      "action": "type",
+      "target": {
+        "strategy": "ID",
+        "value": "last-name",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "lastName",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#last-name",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"last-name\" name=\"lastName\" class=\"input_error form_input\" type=\"text\">"
+      },
+      "value": "Black"
+    },
+    {
+      "id": 67,
+      "action": "ide",
+      "cmd": "contextClick",
+      "target": {
+        "strategy": "ID",
+        "value": "postal-code",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "postalCode",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#postal-code",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "arg": "",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"postal-code\" name=\"postalCode\" class=\"input_error form_input\" type=\"text\">",
+        "rec": true,
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 68,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "postal-code",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "postalCode",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#postal-code",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"postal-code\" name=\"postalCode\" class=\"input_error form_input\" type=\"text\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 69,
+      "action": "type",
+      "target": {
+        "strategy": "ID",
+        "value": "postal-code",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "postalCode",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#postal-code",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"postal-code\" name=\"postalCode\" class=\"input_error form_input\" type=\"text\">"
+      },
+      "value": "55121"
+    },
+    {
+      "id": 70,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "continue",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "submit-button",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "continue",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "input",
+        "describe": "<input id=\"continue\" name=\"continue\" class=\"submit-button btn btn_primary cart_button btn_action\" type=\"submit\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-step-one.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 71,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[3]",
+            "index": null,
+            "label": "tag only, item 3 of 3",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Checkout: Overview"
+    },
+    {
+      "id": 72,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.cart_quantity_label",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='cart_quantity_label']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "cart_quantity_label",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"cart_quantity_label\">"
+      },
+      "value": "QTY"
+    },
+    {
+      "id": 73,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.cart_desc_label",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='cart_desc_label']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "cart_desc_label",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"cart_desc_label\">"
+      },
+      "value": "Description"
+    },
+    {
+      "id": 74,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_4_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name'])[1]",
+            "index": null,
+            "label": "class attribute (exact), item 1 of 4",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name\">"
+      },
+      "value": "Sauce Labs Backpack"
+    },
+    {
+      "id": 75,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_1_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name'])[2]",
+            "index": null,
+            "label": "class attribute (exact), item 2 of 4",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name\">"
+      },
+      "value": "Sauce Labs Bolt T-Shirt"
+    },
+    {
+      "id": 76,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_5_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name'])[3]",
+            "index": null,
+            "label": "class attribute (exact), item 3 of 4",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name\">"
+      },
+      "value": "Sauce Labs Fleece Jacket"
+    },
+    {
+      "id": 77,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_3_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name'])[4]",
+            "index": null,
+            "label": "class attribute (exact), item 4 of 4",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name\">"
+      },
+      "value": "Test.allTheThings() T-Shirt (Red)"
+    },
+    {
+      "id": 78,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div[data-test='payment-info-label']",
+        "index": null,
+        "label": "attribute data-test",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='summary_info_label'])[1]",
+            "index": null,
+            "label": "class attribute (exact), item 1 of 3",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"summary_info_label\">"
+      },
+      "value": "Payment Information:"
+    },
+    {
+      "id": 79,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div[data-test='payment-info-value']",
+        "index": null,
+        "label": "attribute data-test",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='summary_value_label'])[1]",
+            "index": null,
+            "label": "class attribute (exact), item 1 of 2",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"summary_value_label\">"
+      },
+      "value": "SauceCard #31337"
+    },
+    {
+      "id": 80,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div[data-test='shipping-info-label']",
+        "index": null,
+        "label": "attribute data-test",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='summary_info_label'])[2]",
+            "index": null,
+            "label": "class attribute (exact), item 2 of 3",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"summary_info_label\">"
+      },
+      "value": "Shipping Information:"
+    },
+    {
+      "id": 81,
+      "action": "assertUrl",
+      "value": "/checkout-step-two.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-two.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 83,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-two.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 82,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-step-two.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 84,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "finish",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "btn_action",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "finish",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 92,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"finish\" name=\"finish\" class=\"btn btn_action btn_medium cart_button\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-step-two.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 85,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "h2.complete-header",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//h2[@class='complete-header']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "complete-header",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 112,
+      "meta": {
+        "tag": "h2",
+        "describe": "<h2 class=\"complete-header\">"
+      },
+      "value": "Thank you for your order!"
+    },
+    {
+      "id": 86,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[2]",
+            "index": null,
+            "label": "tag only, item 2 of 2",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 112,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Checkout: Complete!"
+    },
+    {
+      "id": 87,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.complete-text",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='complete-text']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "complete-text",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 112,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"complete-text\">"
+      },
+      "value": "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
+    },
+    {
+      "id": 88,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "back-to-products",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "back-to-products",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#back-to-products",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 112,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"back-to-products\" name=\"back-to-products\" class=\"btn btn_primary btn_small\">"
+      },
+      "value": "Back Home"
+    },
+    {
+      "id": 89,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "generate-pdf-order",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "generate-pdf-button",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "generate-pdf-order",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 112,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"generate-pdf-order\" name=\"generate-pdf-order\" class=\"btn btn_primary btn_small generate-pdf-button\">"
+      },
+      "value": "Generate PDF order"
+    },
+    {
+      "id": 90,
+      "action": "assertUrl",
+      "value": "/checkout-complete.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-complete.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 92,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-complete.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 91,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/checkout-complete.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 93,
+      "action": "ide",
+      "cmd": "mouseOver",
+      "target": {
+        "strategy": "ID",
+        "value": "root",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#root",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='root']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "arg": "",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"root\">",
+        "rec": true
+      }
+    },
+    {
+      "id": 94,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "generate-pdf-order",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CLASS_NAME",
+            "value": "generate-pdf-button",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "NAME",
+            "value": "generate-pdf-order",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 200,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"generate-pdf-order\" name=\"generate-pdf-order\" class=\"btn btn_primary btn_small generate-pdf-button\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-complete.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 95,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "back-to-products",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "back-to-products",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#back-to-products",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"back-to-products\" name=\"back-to-products\" class=\"btn btn_primary btn_small\">",
+        "pageUrl": "https://www.saucedemo.com/checkout-complete.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 96,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.title",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[2]",
+            "index": null,
+            "label": "tag only, item 2 of 4",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "title",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"title\">"
+      },
+      "value": "Products"
+    },
+    {
+      "id": 97,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "span.active_option",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//span)[4]",
+            "index": null,
+            "label": "tag only, item 4 of 4",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "active_option",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "span",
+        "describe": "<span class=\"active_option\">"
+      },
+      "value": "Name (A to Z)"
+    },
+    {
+      "id": 98,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_4_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[1]",
+            "index": null,
+            "label": "class attribute (exact), item 1 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Backpack"
+    },
+    {
+      "id": 99,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "add-to-cart-sauce-labs-backpack",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "NAME",
+            "value": "add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "name",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#add-to-cart-sauce-labs-backpack",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"add-to-cart-sauce-labs-backpack\" name=\"add-to-cart-sauce-labs-backpack\" class=\"btn btn_primary btn_small btn_inventory \">"
+      },
+      "value": "Add to cart"
+    },
+    {
+      "id": 100,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_0_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[2]",
+            "index": null,
+            "label": "class attribute (exact), item 2 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Bike Light"
+    },
+    {
+      "id": 101,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_1_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[3]",
+            "index": null,
+            "label": "class attribute (exact), item 3 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Bolt T-Shirt"
+    },
+    {
+      "id": 102,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_5_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[4]",
+            "index": null,
+            "label": "class attribute (exact), item 4 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Fleece Jacket"
+    },
+    {
+      "id": 103,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_2_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[5]",
+            "index": null,
+            "label": "class attribute (exact), item 5 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Sauce Labs Onesie"
+    },
+    {
+      "id": 104,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#item_3_title_link > div.inventory_item_name",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//div[@class='inventory_item_name '])[6]",
+            "index": null,
+            "label": "class attribute (exact), item 6 of 6",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"inventory_item_name \">"
+      },
+      "value": "Test.allTheThings() T-Shirt (Red)"
+    },
+    {
+      "id": 105,
+      "action": "assertUrl",
+      "value": "/inventory.html",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 107,
+      "action": "log",
+      "value": "Opened Swag Labs",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 106,
+      "action": "screenshot",
+      "value": "",
+      "observedDelayMs": 0,
+      "meta": {
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 108,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "react-burger-menu-btn",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#react-burger-menu-btn",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='react-burger-menu-btn']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 126,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"react-burger-menu-btn\" type=\"button\">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 109,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "inventory_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "All Items",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "All Items",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"inventory_sidebar_link\" class=\"bm-item menu-item\">"
+      },
+      "value": "All Items"
+    },
+    {
+      "id": 110,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "dynamic_catalog_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "Dynamic Catalog",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "Dynamic Catalog",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"dynamic_catalog_sidebar_link\" class=\"bm-item menu-item\">"
+      },
+      "value": "Dynamic Catalog"
+    },
+    {
+      "id": 111,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "about_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "About",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "About",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"about_sidebar_link\" class=\"bm-item menu-item\">"
+      },
+      "value": "About"
+    },
+    {
+      "id": 112,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "logout_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "Logout",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "Logout",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"logout_sidebar_link\" class=\"bm-item menu-item\">"
+      },
+      "value": "Logout"
+    },
+    {
+      "id": 113,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "reset_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "Reset App State",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "Reset App State",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"reset_sidebar_link\" class=\"bm-item menu-item\">"
+      },
+      "value": "Reset App State"
+    },
+    {
+      "id": 114,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "react-burger-cross-btn",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#react-burger-cross-btn",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='react-burger-cross-btn']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 132,
+      "meta": {
+        "tag": "button",
+        "describe": "<button id=\"react-burger-cross-btn\" type=\"button\">"
+      },
+      "value": "Close Menu"
+    },
+    {
+      "id": 115,
+      "action": "click",
+      "target": {
+        "strategy": "ID",
+        "value": "logout_sidebar_link",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "LINK_TEXT",
+            "value": "Logout",
+            "index": null,
+            "label": "full link text",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "PARTIAL_LINK_TEXT",
+            "value": "Logout",
+            "index": null,
+            "label": "start of link text",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 0,
+      "meta": {
+        "tag": "a",
+        "describe": "<a id=\"logout_sidebar_link\" class=\"bm-item menu-item\">",
+        "pageUrl": "https://www.saucedemo.com/inventory.html",
+        "pageTitle": "Swag Labs"
+      }
+    },
+    {
+      "id": 116,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "Accepted usernames are:"
+    },
+    {
+      "id": 117,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "standard_user"
+    },
+    {
+      "id": 118,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "locked_out_user"
+    },
+    {
+      "id": 119,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "problem_user"
+    },
+    {
+      "id": 120,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "performance_glitch_user"
+    },
+    {
+      "id": 121,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "error_user"
+    },
+    {
+      "id": 122,
+      "action": "assertText",
+      "target": {
+        "strategy": "ID",
+        "value": "login_credentials",
+        "index": null,
+        "label": "id",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "CSS_SELECTOR",
+            "value": "#login_credentials",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "XPATH",
+            "value": "//*[@id='login_credentials']",
+            "index": null,
+            "label": "id",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div id=\"login_credentials\" class=\"login_credentials\">"
+      },
+      "value": "visual_user"
+    },
+    {
+      "id": 123,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "#login_credentials > h4",
+        "index": null,
+        "label": "path with classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "(//h4)[1]",
+            "index": null,
+            "label": "tag only, item 1 of 2",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "h4",
+        "describe": "<h4>"
+      },
+      "value": "Accepted usernames are:"
+    },
+    {
+      "id": 124,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.login_password",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='login_password']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "login_password",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"login_password\">"
+      },
+      "value": "Password for all users:"
+    },
+    {
+      "id": 125,
+      "action": "assertText",
+      "target": {
+        "strategy": "CSS_SELECTOR",
+        "value": "div.login_password",
+        "index": null,
+        "label": "tag + classes",
+        "count": 1,
+        "chain": [],
+        "fallbacks": [
+          {
+            "strategy": "XPATH",
+            "value": "//div[@class='login_password']",
+            "index": null,
+            "label": "class attribute (exact)",
+            "count": 1,
+            "chain": []
+          },
+          {
+            "strategy": "CLASS_NAME",
+            "value": "login_password",
+            "index": null,
+            "label": "single class",
+            "count": 1,
+            "chain": []
+          }
+        ]
+      },
+      "frame": null,
+      "observedDelayMs": 162,
+      "meta": {
+        "tag": "div",
+        "describe": "<div class=\"login_password\">"
+      },
+      "value": "secret_sauce"
+    }
+  ],
+  "options": {
+    "waits": "auto",
+    "healing": true,
+    "exceptions": true
+  },
+  "browser": "chrome",
+  "window": {
+    "width": 1920,
+    "height": 1032
+  }
+}
